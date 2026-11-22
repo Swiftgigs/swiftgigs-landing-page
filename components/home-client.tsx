@@ -419,7 +419,7 @@ export function HomeClient() {
   }, [mobileMenuOpen]);
 
   return (
-    <div className="relative min-h-screen bg-background text-foreground overflow-x-clip">
+    <div className="relative min-h-screen bg-background text-foreground overflow-clip">
 
       {/* <ScrollTrail progress={trailLength} /> */}
       <VideoModal src={modalSrc} onClose={() => setModalSrc(null)} />

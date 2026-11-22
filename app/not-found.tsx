@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { Home, ListChecks } from 'lucide-react';
 import { PageNav, PageFooter } from '@/components/page-nav';
 import { Button } from '@/components/ui/button';
+import { TaskIllustration } from '@/components/task-illustration';
 
 export const metadata: Metadata = {
   title: 'Page Not Found | Swiftgigs',
@@ -20,13 +21,11 @@ export default function NotFound() {
         <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-80 rounded-full bg-primary/[0.09] blur-3xl" aria-hidden />
 
         <div className="relative text-center max-w-xl">
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-5">
+          <TaskIllustration variant="lost" className="mx-auto mb-6 w-[min(24rem,90%)] h-auto" />
+          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-3">
             Error 404
           </span>
-          <p className="font-display font-bold text-[7rem] sm:text-[9rem] leading-none tracking-[-0.04em] text-primary/15 select-none" aria-hidden>
-            404
-          </p>
-          <h1 className="-mt-4 sm:-mt-6 text-3xl sm:text-4xl font-display font-bold tracking-[-0.015em] leading-[1.1] mb-4">
+          <h1 className="text-3xl sm:text-4xl font-display font-bold tracking-[-0.015em] leading-[1.1] mb-4">
             This page wandered off
           </h1>
           <p className="text-muted-foreground leading-relaxed mb-8">
