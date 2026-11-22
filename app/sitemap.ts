@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const BASE = 'https://swiftgigs.com.ng';
+const BASE = 'https://useswiftgigs.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date('2026-10-31');

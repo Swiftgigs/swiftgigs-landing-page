@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     title: 'Careers at Swiftgigs | Join Our Remote Internship Team',
     description: 'Fully remote internships at an early-stage Nigerian startup building something revolutionary.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/careers',
+    url: 'https://useswiftgigs.com/careers',
   },
   twitter: {
     title: 'Careers at Swiftgigs',
     description: 'Remote internships at an early-stage Nigerian startup.',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/careers' },
+  alternates: { canonical: 'https://useswiftgigs.com/careers' },
 };
 
 const whatYouGet = [
@@ -193,7 +193,7 @@ export default function CareersPage() {
                   {role.ideal}
                 </p>
                 <a
-                  href={`mailto:support@swiftgigs.com.ng?subject=Internship Application: ${encodeURIComponent(role.title)}`}
+                  href={`mailto:elliot@useswiftgigs.com?subject=Internship Application: ${encodeURIComponent(role.title)}`}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary/80 transition group"
                 >
                   Apply for this role
@@ -216,7 +216,7 @@ export default function CareersPage() {
             </p>
           </div>
           <a
-            href="mailto:support@swiftgigs.com.ng?subject=I want to contribute to Swiftgigs"
+            href="mailto:elliot@useswiftgigs.com?subject=I want to contribute to Swiftgigs"
             className="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 bg-white text-primary hover:bg-white/90 font-bold rounded-full px-6 py-3 text-sm transition-colors"
           >
             <WhatsAppIcon className="w-4 h-4" />

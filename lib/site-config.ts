@@ -14,4 +14,4 @@ export const WHATSAPP_DISPLAY = '+234 814 273 6424';
 
 export const WHATSAPP_PLAIN = `https://wa.me/${WHATSAPP_NUMBER}`;
 
-export const SUPPORT_EMAIL = 'support@swiftgigs.com.ng';
+export const SUPPORT_EMAIL = 'support@useswiftgigs.com';

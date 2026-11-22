@@ -9,9 +9,9 @@ export const metadata: Metadata = {
     title: 'Privacy Policy | Swiftgigs',
     description: 'Our NDPR-compliant privacy policy explaining how we handle your data.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/privacy',
+    url: 'https://useswiftgigs.com/privacy',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/privacy' },
+  alternates: { canonical: 'https://useswiftgigs.com/privacy' },
   robots: { index: true, follow: false },
 };
 import { WhatsAppIcon } from '@/components/whatsapp-icon';
@@ -236,12 +236,12 @@ export default function PrivacyPage() {
                         </div>
                       </a>
                       <a
-                        href="mailto:support@swiftgigs.com.ng"
+                        href="mailto:support@useswiftgigs.com"
                         className="flex items-center gap-3 bg-card border border-border rounded-xl p-4 hover:border-primary/40 transition group"
                       >
                         <Mail className="w-5 h-5 text-primary shrink-0" />
                         <div>
-                          <p className="text-sm font-semibold group-hover:text-primary transition">support@swiftgigs.com.ng</p>
+                          <p className="text-sm font-semibold group-hover:text-primary transition">support@useswiftgigs.com</p>
                           <p className="text-xs text-muted-foreground">Data protection enquiries</p>
                         </div>
                       </a>

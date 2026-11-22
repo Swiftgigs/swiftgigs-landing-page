@@ -9,9 +9,9 @@ export const metadata: Metadata = {
     title: 'Terms & Conditions | Swiftgigs',
     description: 'Read our Terms & Conditions for using the Swiftgigs platform.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/terms',
+    url: 'https://useswiftgigs.com/terms',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/terms' },
+  alternates: { canonical: 'https://useswiftgigs.com/terms' },
   robots: { index: true, follow: false },
 };
 import { WhatsAppIcon } from '@/components/whatsapp-icon';
@@ -231,12 +231,12 @@ export default function TermsPage() {
                         </div>
                       </a>
                       <a
-                        href="mailto:support@swiftgigs.com.ng"
+                        href="mailto:support@useswiftgigs.com"
                         className="flex items-center gap-3 bg-card border border-border rounded-xl p-4 hover:border-primary/40 transition group"
                       >
                         <Mail className="w-5 h-5 text-primary shrink-0" />
                         <div>
-                          <p className="text-sm font-semibold group-hover:text-primary transition">support@swiftgigs.com.ng</p>
+                          <p className="text-sm font-semibold group-hover:text-primary transition">support@useswiftgigs.com</p>
                           <p className="text-xs text-muted-foreground">For legal enquiries</p>
                         </div>
                       </a>

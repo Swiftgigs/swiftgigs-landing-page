@@ -12,16 +12,16 @@ export const metadata: Metadata = {
     title: 'Data Deletion Instructions | Swiftgigs',
     description: 'Request deletion of your Swiftgigs account and personal data.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/data-deletion',
+    url: 'https://useswiftgigs.com/data-deletion',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/data-deletion' },
+  alternates: { canonical: 'https://useswiftgigs.com/data-deletion' },
   robots: { index: true, follow: false },
 };
 
 const steps = [
   {
     title: 'Send a deletion request',
-    body: 'Email support@swiftgigs.com.ng with the subject "Data Deletion Request", or message us on WhatsApp. Include the phone number or email address linked to your Swiftgigs account so we can find your records.',
+    body: 'Email customercare@useswiftgigs.com with the subject "Data Deletion Request", or message us on WhatsApp. Include the phone number or email address linked to your Swiftgigs account so we can find your records.',
   },
   {
     title: 'Verify your identity',
@@ -106,12 +106,12 @@ export default function DataDeletionPage() {
           </div>
           <div className="sm:pl-14 grid sm:grid-cols-2 gap-4">
             <a
-              href="mailto:support@swiftgigs.com.ng?subject=Data%20Deletion%20Request"
+              href="mailto:customercare@useswiftgigs.com?subject=Data%20Deletion%20Request"
               className="flex items-center gap-3 bg-card border border-border rounded-xl p-4 hover:border-primary/40 transition group"
             >
               <Mail className="w-5 h-5 text-primary shrink-0" />
               <div>
-                <p className="text-sm font-semibold group-hover:text-primary transition">support@swiftgigs.com.ng</p>
+                <p className="text-sm font-semibold group-hover:text-primary transition">customercare@useswiftgigs.com</p>
                 <p className="text-xs text-muted-foreground">Subject: Data Deletion Request</p>
               </div>
             </a>

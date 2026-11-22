@@ -13,10 +13,10 @@ export const metadata: Metadata = {
     title: '5 Everyday Tasks You Should Stop Doing Yourself',
     description: '5 common tasks to delegate to Swiftgigs workers and reclaim your time.',
     type: 'article',
-    url: 'https://swiftgigs.com.ng/blog/tasks-to-delegate',
+    url: 'https://useswiftgigs.com/blog/tasks-to-delegate',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/blog/tasks-to-delegate' },
+  alternates: { canonical: 'https://useswiftgigs.com/blog/tasks-to-delegate' },
   other: {
     'article:published_time': '2026-05-04',
     'article:author': 'Swiftgigs',
@@ -30,9 +30,9 @@ const articleJsonLd = {
   headline: '5 Everyday Tasks You Should Stop Doing Yourself',
   description: '5 common tasks to delegate to Swiftgigs workers and reclaim your time.',
   datePublished: '2026-05-04',
-  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://swiftgigs.com.ng' },
-  publisher: { '@type': 'Organization', name: 'Swiftgigs', logo: { '@type': 'ImageObject', url: 'https://swiftgigs.com.ng/logo-icon.png' } },
-  url: 'https://swiftgigs.com.ng/blog/tasks-to-delegate',
+  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://useswiftgigs.com' },
+  publisher: { '@type': 'Organization', name: 'Swiftgigs', logo: { '@type': 'ImageObject', url: 'https://useswiftgigs.com/logo-icon.png' } },
+  url: 'https://useswiftgigs.com/blog/tasks-to-delegate',
 };
 
 const tasks = [

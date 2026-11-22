@@ -108,7 +108,7 @@ export function PageFooter() {
             <ul className="space-y-3 text-[15px] text-white/65">
               <li><a href="/waitlist" className="hover:text-white transition">Waitlist</a></li>
               <li><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-white transition">WhatsApp</a></li>
-              <li><a href="mailto:support@swiftgigs.com.ng" className="hover:text-white transition">Email</a></li>
+              <li><a href="mailto:support@useswiftgigs.com" className="hover:text-white transition">Email</a></li>
             </ul>
           </div>
         </div>

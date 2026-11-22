@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     description:
       'Be first in line to earn from flexible, escrow-protected jobs on WhatsApp.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/waitlist',
+    url: 'https://useswiftgigs.com/waitlist',
   },
   twitter: {
     title: 'Swiftgigs Worker Waitlist',
     description: 'Be first in line to earn with your skills on Swiftgigs.',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/waitlist' },
+  alternates: { canonical: 'https://useswiftgigs.com/waitlist' },
 };
 
 export default function WaitlistPage() {

@@ -15,13 +15,13 @@ export const metadata: Metadata = {
     title: 'About Swiftgigs | Building Nigeria\'s Most Trusted Task Platform',
     description: 'Our mission, values, and the founder story behind Swiftgigs.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/about',
+    url: 'https://useswiftgigs.com/about',
   },
   twitter: {
     title: 'About Swiftgigs',
     description: 'Our mission, values, and the story behind Swiftgigs.',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/about' },
+  alternates: { canonical: 'https://useswiftgigs.com/about' },
 };
 
 const stats = [

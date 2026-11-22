@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description:
       'Connect with verified local workers for cleaning, errands, deliveries & more in Nigeria. No app needed just WhatsApp.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng',
+    url: 'https://useswiftgigs.com',
     siteName: 'Swiftgigs',
     locale: 'en_NG',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Swiftgigs on-demand tasks via WhatsApp in Nigeria' }],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: '@swiftgigs_tech',
     images: ['/og-image.png'],
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng' },
+  alternates: { canonical: 'https://useswiftgigs.com' },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
 };
 
@@ -46,8 +46,8 @@ const organizationJsonLd = {
   name: 'Swiftgigs',
   description:
     'On-demand task marketplace connecting customers with verified local workers via WhatsApp in Nigeria.',
-  url: 'https://swiftgigs.com.ng',
-  logo: 'https://swiftgigs.com.ng/logo-icon.png',
+  url: 'https://useswiftgigs.com',
+  logo: 'https://useswiftgigs.com/logo-icon.png',
   // Entity links for Google's Knowledge Graph & AI assistants.
   // TODO: append LinkedIn/Instagram profile URLs when those go live.
   sameAs: [
@@ -58,7 +58,7 @@ const organizationJsonLd = {
     '@type': 'ContactPoint',
     contactType: 'customer service',
     telephone: '+234-814-273-6424',
-    email: 'support@swiftgigs.com.ng',
+    email: 'support@useswiftgigs.com',
     availableLanguage: 'English',
   },
   hasOfferCatalog: {

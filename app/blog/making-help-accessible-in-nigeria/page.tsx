@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     title: 'How Swiftgigs Is Making Everyday Help More Accessible in Nigeria',
     description: 'The story behind Swiftgigs and how we\'re changing local services in Nigeria.',
     type: 'article',
-    url: 'https://swiftgigs.com.ng/blog/making-help-accessible-in-nigeria',
+    url: 'https://useswiftgigs.com/blog/making-help-accessible-in-nigeria',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     title: 'How Swiftgigs Is Making Everyday Help More Accessible in Nigeria',
     description: 'The story behind Swiftgigs and our mission to change local services.',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/blog/making-help-accessible-in-nigeria' },
+  alternates: { canonical: 'https://useswiftgigs.com/blog/making-help-accessible-in-nigeria' },
   other: {
     'article:published_time': '2026-05-04',
     'article:author': 'Swiftgigs',
@@ -34,10 +34,10 @@ const articleJsonLd = {
   headline: 'How Swiftgigs Is Making Everyday Help More Accessible in Nigeria',
   description: 'The story behind Swiftgigs and how we\'re changing local services in Nigeria.',
   datePublished: '2026-05-04',
-  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://swiftgigs.com.ng' },
-  publisher: { '@type': 'Organization', name: 'Swiftgigs', logo: { '@type': 'ImageObject', url: 'https://swiftgigs.com.ng/logo-icon.png' } },
-  url: 'https://swiftgigs.com.ng/blog/making-help-accessible-in-nigeria',
-  mainEntityOfPage: 'https://swiftgigs.com.ng/blog/making-help-accessible-in-nigeria',
+  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://useswiftgigs.com' },
+  publisher: { '@type': 'Organization', name: 'Swiftgigs', logo: { '@type': 'ImageObject', url: 'https://useswiftgigs.com/logo-icon.png' } },
+  url: 'https://useswiftgigs.com/blog/making-help-accessible-in-nigeria',
+  mainEntityOfPage: 'https://useswiftgigs.com/blog/making-help-accessible-in-nigeria',
 };
 
 export default function BlogPost1() {

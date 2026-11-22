@@ -17,6 +17,6 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: 'Google-Extended', allow: '/' },
       { userAgent: 'CCBot', allow: '/' },
     ],
-    sitemap: 'https://swiftgigs.com.ng/sitemap.xml',
+    sitemap: 'https://useswiftgigs.com/sitemap.xml',
   };
 }

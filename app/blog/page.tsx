@@ -14,13 +14,13 @@ export const metadata: Metadata = {
     title: 'Swiftgigs Blog | Insights on Local Services & Productivity in Nigeria',
     description: 'Tips, guides, and stories from the Swiftgigs team.',
     type: 'website',
-    url: 'https://swiftgigs.com.ng/blog',
+    url: 'https://useswiftgigs.com/blog',
   },
   twitter: {
     title: 'Swiftgigs Blog',
     description: 'Tips, guides, and stories about local services in Nigeria.',
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/blog' },
+  alternates: { canonical: 'https://useswiftgigs.com/blog' },
 };
 
 const posts = [

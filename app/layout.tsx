@@ -16,7 +16,7 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://swiftgigs.com.ng'),
+  metadataBase: new URL('https://useswiftgigs.com'),
   title: {
     default: 'Swiftgigs | On-Demand Tasks via WhatsApp in Nigeria',
     template: '%s | Swiftgigs',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     'errand runner Lagos',
     'trusted workers Abuja',
   ],
-  authors: [{ name: 'Swiftgigs', url: 'https://swiftgigs.com.ng' }],
+  authors: [{ name: 'Swiftgigs', url: 'https://useswiftgigs.com' }],
   creator: 'Swiftgigs',
   publisher: 'Swiftgigs',
   openGraph: {
@@ -69,11 +69,11 @@ const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'Swiftgigs',
-  url: 'https://swiftgigs.com.ng',
+  url: 'https://useswiftgigs.com',
   description: 'On-demand task marketplace via WhatsApp in Nigeria',
   potentialAction: {
     '@type': 'SearchAction',
-    target: 'https://swiftgigs.com.ng/?q={search_term_string}',
+    target: 'https://useswiftgigs.com/?q={search_term_string}',
     'query-input': 'required name=search_term_string',
   },
 };

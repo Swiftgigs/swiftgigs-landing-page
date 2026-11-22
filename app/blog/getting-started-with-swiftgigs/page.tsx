@@ -14,10 +14,10 @@ export const metadata: Metadata = {
     title: 'Your First Swiftgigs Experience: What to Expect',
     description: 'Step-by-step guide to your first Swiftgigs task, no surprises.',
     type: 'article',
-    url: 'https://swiftgigs.com.ng/blog/getting-started-with-swiftgigs',
+    url: 'https://useswiftgigs.com/blog/getting-started-with-swiftgigs',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
-  alternates: { canonical: 'https://swiftgigs.com.ng/blog/getting-started-with-swiftgigs' },
+  alternates: { canonical: 'https://useswiftgigs.com/blog/getting-started-with-swiftgigs' },
   other: {
     'article:published_time': '2026-05-04',
     'article:author': 'Swiftgigs',
@@ -30,8 +30,8 @@ const articleJsonLd = {
   '@type': 'HowTo',
   name: 'How to Book Your First Task on Swiftgigs',
   description: 'Step-by-step guide to booking your first task on Swiftgigs via WhatsApp.',
-  url: 'https://swiftgigs.com.ng/blog/getting-started-with-swiftgigs',
-  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://swiftgigs.com.ng' },
+  url: 'https://useswiftgigs.com/blog/getting-started-with-swiftgigs',
+  author: { '@type': 'Organization', name: 'Swiftgigs', url: 'https://useswiftgigs.com' },
   step: [
     { '@type': 'HowToStep', name: 'Describe your task', text: 'Message Swiftgigs on WhatsApp, pick a category, share your location and describe the task.' },
     { '@type': 'HowToStep', name: 'Choose a worker',          text: 'Pick a worker near you from the list.' },
