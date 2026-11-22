@@ -1193,7 +1193,10 @@ export function HomeClient() {
 
           {/* ── Footer ── */}
           <footer id="footer" className="bg-ink text-white pt-16 pb-8 px-4 mt-4 relative overflow-hidden">
-            <MapBackground tone="dark" className="hidden md:block [mask-image:radial-gradient(ellipse_90%_85%_at_50%_20%,black,transparent)] opacity-80" />
+            <div aria-hidden className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_45%_70%_at_78%_50%,rgba(134,87,162,0.28),transparent_70%)]" />
+      <div aria-hidden className="absolute inset-0 pointer-events-none bg-[url('/africa-map.svg')] bg-no-repeat bg-[position:right_-5rem_center] md:bg-[position:right_8%_center] bg-[length:auto_105%] opacity-60 md:opacity-90" />
+            <div aria-hidden className="absolute inset-0 pointer-events-none bg-gradient-to-r from-ink via-ink/75 to-transparent md:via-ink/50" />
+            <div aria-hidden className="absolute inset-x-0 top-0 h-24 pointer-events-none bg-gradient-to-b from-ink to-transparent" />
             <div className="max-w-6xl mx-auto relative">
               <div className="grid grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-x-6 gap-y-10 md:gap-10 mb-12 md:mb-16">
                 <div className="col-span-2 md:col-span-1">
