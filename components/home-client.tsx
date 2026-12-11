@@ -5,7 +5,7 @@ import { AnimateIn } from '@/components/animate-in';
 import {
   Accordion, AccordionItem, AccordionTrigger, AccordionContent,
 } from '@/components/ui/accordion';
-import { CheckCircle, Shield, Menu, X, ArrowRight, Sparkles, Wrench, ShoppingBag, Scissors, Truck, BadgeCheck, Timer, Lock, MapPin, ChevronDown, ChevronRight, ArrowLeft, Phone, Video as VideoIcon, Mic, Paperclip, MoreVertical, Play, Wifi, Signal, BatteryFull, Maximize2, Minimize2, HelpCircle } from 'lucide-react';
+import { CheckCircle, Shield, Menu, X, ArrowRight, Sparkles, Wrench, ShoppingBag, Scissors, Truck, BadgeCheck, Timer, Lock, MapPin, ChevronDown, ChevronRight, ArrowLeft, Phone, Video as VideoIcon, Mic, Paperclip, MoreVertical, Ellipsis, Play, Wifi, Signal, BatteryFull, Maximize2, Minimize2, HelpCircle } from 'lucide-react';
 import { WhatsAppIcon } from '@/components/whatsapp-icon';
 import { ClosingCta } from '@/components/closing-cta';
 import { NigeriaMap } from '@/components/nigeria-map';
@@ -348,8 +348,9 @@ export function HomeClient() {
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = mobileMenuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
+    // lock scrolling on <html> (not <body>): a scrolling <body> would break the sticky navbar
+    document.documentElement.style.overflow = mobileMenuOpen ? 'hidden' : '';
+    return () => { document.documentElement.style.overflow = ''; };
   }, [mobileMenuOpen]);
 
   return (
@@ -373,12 +374,12 @@ export function HomeClient() {
 
       <div className="sticky top-0 z-50 px-3 sm:px-4 pt-2.5 sm:pt-3.5">
         <nav
-          className={`relative max-w-5xl mx-auto border backdrop-blur-xl transition-[border-radius,background-color,border-color,box-shadow] duration-300 ${
+          className={`relative max-w-5xl mx-auto border backdrop-blur-2xl backdrop-saturate-150 transition-[border-radius,background-color,border-color,box-shadow] duration-300 ${
             mobileMenuOpen && isPhone ? 'rounded-[1.65rem]' : 'rounded-full'
           } ${
             scrolled || mobileMenuOpen
-              ? 'bg-background/92 border-border shadow-[0_14px_44px_-18px_rgba(32,22,48,0.35)]'
-              : 'bg-background/65 border-border/60'
+              ? 'bg-white/65 border-white/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.85),0_14px_44px_-18px_rgba(32,22,48,0.35)]'
+              : 'bg-white/35 border-white/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_8px_32px_-14px_rgba(32,22,48,0.2)]'
           }`}
         >
           <div className="relative pl-3.5 pr-2 sm:pl-4 sm:pr-2.5 h-14 flex items-center justify-between gap-3">
@@ -446,7 +447,7 @@ export function HomeClient() {
                 exit={isPhone ? { height: 0, opacity: 0 } : { opacity: 0, scale: 0.97, y: -8 }}
                 transition={{ duration: isPhone ? 0.32 : 0.24, ease: [0.16, 1, 0.3, 1] }}
                 style={isPhone ? undefined : { transformOrigin: 'top right' }}
-                className="lg:hidden overflow-hidden md:absolute md:right-0 md:top-[calc(100%+0.625rem)] md:w-[22rem] md:rounded-[1.65rem] md:border md:border-border md:bg-background/95 md:backdrop-blur-xl md:shadow-[0_24px_60px_-20px_rgba(32,22,48,0.45)]"
+                className="lg:hidden overflow-hidden md:absolute md:right-0 md:top-[calc(100%+0.625rem)] md:w-[22rem] md:rounded-[1.65rem] md:border md:border-white/70 md:bg-white/70 md:backdrop-blur-2xl md:backdrop-saturate-150 md:shadow-[0_24px_60px_-20px_rgba(32,22,48,0.45)]"
               >
                 <motion.div variants={menuListVariants} initial="hidden" animate="show"
                   className="px-2.5 pb-3 pt-1 border-t border-border/60 md:border-t-0 md:pt-2.5">
@@ -492,11 +493,11 @@ export function HomeClient() {
           <div className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 top-[42%] overflow-hidden opacity-40" aria-hidden>
             <NigeriaMap className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[135%] max-w-3xl" pinsClassName="hidden" />
           </div>
-          <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden><div className="absolute -top-44 right-[-12%] h-[520px] w-[520px] rounded-full bg-primary/[0.08] blur-3xl" /></div>
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 -top-[4.5rem] overflow-hidden" aria-hidden><div className="absolute -top-44 right-[-12%] h-[520px] w-[520px] rounded-full bg-primary/[0.08] blur-3xl" /></div>
 
           <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 pt-9 sm:pt-12 md:pt-16 pb-20 sm:pb-24 md:pb-32 grid lg:grid-cols-[1.05fr_0.95fr] gap-12 sm:gap-16 lg:gap-6 items-center relative flex-1">
             {/* Copy */}
-            <div className="max-w-xl md:max-w-3xl lg:max-w-xl md:mx-auto md:text-center lg:mx-0 lg:text-left">
+            <div className="max-w-xl md:max-w-3xl lg:max-w-xl mx-auto text-center lg:mx-0 lg:text-left">
               <motion.h1 variants={fadeUp} initial="hidden" animate="show" custom={1}
                 className="font-display font-bold text-[clamp(2.35rem,11vw,2.75rem)] leading-[1.04] md:text-[4.25rem] lg:text-[4rem] tracking-[-0.02em] mb-5 sm:mb-6">
                 <T>{"Everyday help,"}</T><br />
@@ -505,12 +506,12 @@ export function HomeClient() {
               </motion.h1>
 
               <motion.p variants={fadeUp} initial="hidden" animate="show" custom={2}
-                className="text-base sm:text-lg md:text-[1.25rem] lg:text-lg text-foreground/60 leading-relaxed mb-7 sm:mb-9 max-w-md md:max-w-2xl lg:max-w-md md:mx-auto lg:mx-0">
+                className="text-base sm:text-lg md:text-[1.25rem] lg:text-lg text-foreground/60 leading-relaxed mb-7 sm:mb-9 max-w-md md:max-w-2xl lg:max-w-md mx-auto lg:mx-0">
                 <T>{"Swiftgigs helps you find trusted workers near you for cleaning, errands, repairs and more. Choose a worker, agree the price, and we keep your money safe until the job is done. No app to download."}</T>
               </motion.p>
 
               <motion.div variants={fadeUp} initial="hidden" animate="show" custom={3}
-                className="flex flex-col sm:flex-row items-stretch sm:items-center md:justify-center lg:justify-start gap-3 mb-10">
+                className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 mb-10">
                 <Link href="/waitlist">
                   <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }}>
                     <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full font-semibold px-7 md:px-9 w-full sm:w-auto h-12 md:h-14 lg:h-12 text-[15px] md:text-[17px] lg:text-[15px] shadow-[0_10px_28px_-10px_rgba(134,87,162,0.65)]">
@@ -528,7 +529,7 @@ export function HomeClient() {
               </motion.div>
 
               <motion.div variants={fadeUp} initial="hidden" animate="show" custom={4}
-                className="flex items-center gap-4 md:justify-center lg:justify-start text-left">
+                className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 justify-center lg:justify-start">
                 <div className="flex -space-x-2.5">
                   {['bg-primary/90', 'bg-emerald-500', 'bg-amber-400', 'bg-sky-500'].map((c, i) => (
                     <div key={i} className={`w-9 h-9 rounded-full ${c} border-[3px] border-background flex items-center justify-center text-white text-xs font-bold`}>
@@ -536,7 +537,7 @@ export function HomeClient() {
                     </div>
                   ))}
                 </div>
-                <div>
+                <div className="text-center sm:text-left">
                   <p className="text-[13px] md:text-base lg:text-[13px] font-semibold leading-tight mb-0.5"><T>{"Test run finished"}</T></p>
                   <p className="text-[13px] md:text-[15px] lg:text-[13px] text-foreground/55 font-medium leading-tight"><T>{"20 people have tried it from start to finish"}</T></p>
                 </div>
@@ -685,12 +686,12 @@ export function HomeClient() {
 
               <div className="grid lg:grid-cols-2 gap-14 lg:gap-24 items-center">
                 <div className="relative">
-                  <div className="absolute left-[23px] top-6 bottom-6 w-px bg-border hidden sm:block" aria-hidden />
+                  <div className="absolute left-[39.5px] sm:left-[47.5px] top-10 bottom-10 w-px bg-border" aria-hidden />
                   <div className="space-y-2">
                     {steps.map((step, idx) => (
                       <AnimateIn key={idx} variant="fade-up" delay={idx * 110}>
-                        <div className="relative flex gap-4 sm:gap-8 items-start rounded-2xl p-4 sm:p-6 hover:bg-card transition-colors group">
-                          <div className="relative z-10 w-12 h-12 rounded-full bg-card border border-border group-hover:border-primary/40 flex items-center justify-center shrink-0 font-display font-bold text-primary transition-colors">
+                        <div className="relative flex gap-4 sm:gap-8 items-start rounded-2xl p-4 sm:p-6 hover:bg-card active:bg-card transition-colors group">
+                          <div className="relative z-10 w-12 h-12 rounded-full bg-card border border-border group-hover:border-primary/40 group-active:border-primary/40 flex items-center justify-center shrink-0 font-display font-bold text-primary transition-colors">
                             {idx + 1}
                           </div>
                           <div className="pt-1.5">
@@ -702,7 +703,7 @@ export function HomeClient() {
                     ))}
                   </div>
 
-                  <AnimateIn variant="fade-up" delay={380} className="mt-10 ml-5 sm:ml-[72px]">
+                  <AnimateIn variant="fade-up" delay={380} className="mt-10 ml-4 sm:ml-[72px]">
                     <Link href="/waitlist"
                       className="inline-flex items-center gap-2 font-semibold text-primary hover:gap-3 transition-all">
                       <T>{"Join the waitlist in 60 seconds"}</T>
@@ -749,10 +750,10 @@ export function HomeClient() {
                         { init: 'A', role: 'Cleaner' },
                         { init: 'E', role: 'Electrician' },
                         { init: 'T', role: 'Errands' },
-                        { init: '+', role: 'More' },
+                        { init: '', role: 'More' },
                       ].map((w) => (
                         <div key={w.init} className="flex items-center gap-2 bg-card rounded-full pl-1.5 pr-3.5 py-1.5 border border-border shadow-sm">
-                          <span className="w-7 h-7 rounded-full bg-primary/15 text-primary text-xs font-bold flex items-center justify-center">{w.init}</span>
+                          <span className="w-7 h-7 rounded-full bg-primary/15 text-primary text-xs font-bold flex items-center justify-center">{w.role === 'More' ? <Ellipsis className="w-3.5 h-3.5" /> : w.init}</span>
                           <span className="text-[13px] font-medium"><T>{w.role}</T></span>
                           {w.role !== 'More' && <BadgeCheck className="w-4 h-4 text-emerald-600" />}
                         </div>

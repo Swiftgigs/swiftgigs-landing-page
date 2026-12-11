@@ -42,10 +42,7 @@ export function SiteFooter() {
       <div className="relative mx-auto max-w-6xl px-5 pb-8 pt-12 sm:px-6 md:pt-16">
         <div className="grid grid-cols-2 gap-x-6 gap-y-9 md:grid-cols-3 md:gap-x-8 md:gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:gap-10">
           <AnimateIn className="col-span-2 md:col-span-3 lg:col-span-1">
-            <Link href="/" className="inline-flex items-center gap-2.5">
-              <span className="flex size-9 items-center justify-center overflow-hidden rounded-xl bg-white">
-                <Image src="/logo-icon.png" alt="" width={64} height={64} className="size-full scale-[1.7] object-cover" />
-              </span>
+            <Link href="/" className="inline-flex items-center">
               <span className="font-display text-xl font-bold tracking-tight">Swiftgigs</span>
             </Link>
             <p className="mt-4 max-w-[19rem] md:max-w-md text-[15px] leading-relaxed text-white/55">

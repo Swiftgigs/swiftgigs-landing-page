@@ -28,7 +28,7 @@ export function FooterBackdrop() {
           <NigeriaMap
             pinsClassName="hidden"
             dotsClassName="brightness-[1.7] saturate-150"
-            className="absolute left-1/2 top-1/2 h-[105%] -translate-x-1/2 -translate-y-1/2 md:left-auto md:right-[-4%] md:h-[145%] lg:right-[-6%] lg:h-[195%] md:translate-x-0"
+            className="absolute left-1/2 top-1/2 h-[90%] -translate-x-1/2 -translate-y-1/2 md:left-auto md:right-[-4%] md:h-[125%] lg:right-[-6%] lg:h-[165%] md:translate-x-0"
           />
         </motion.div>
       </div>

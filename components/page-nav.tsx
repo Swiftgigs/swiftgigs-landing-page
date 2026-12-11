@@ -28,10 +28,10 @@ export function PageNav({
   return (
     <div className="sticky top-0 z-50 px-3 sm:px-4 pt-2.5 sm:pt-3.5">
       <nav
-        className={`relative max-w-5xl mx-auto rounded-full border backdrop-blur-xl transition-[background-color,border-color,box-shadow] duration-300 ${
+        className={`relative max-w-5xl mx-auto rounded-full border backdrop-blur-2xl backdrop-saturate-150 transition-[background-color,border-color,box-shadow] duration-300 ${
           scrolled
-            ? 'bg-background/92 border-border shadow-[0_14px_44px_-18px_rgba(32,22,48,0.35)]'
-            : 'bg-background/65 border-border/60'
+            ? 'bg-white/65 border-white/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.85),0_14px_44px_-18px_rgba(32,22,48,0.35)]'
+            : 'bg-white/35 border-white/60 shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_8px_32px_-14px_rgba(32,22,48,0.2)]'
         }`}
       >
         <div className="pl-3.5 pr-2 sm:pl-4 sm:pr-2.5 h-14 flex items-center justify-between gap-3">
