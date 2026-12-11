@@ -728,7 +728,7 @@ export function HomeClient() {
           <section id="services" className="scroll-mt-20 py-14 sm:py-16 md:py-28 px-4 sm:px-6">
             <div className="max-w-6xl mx-auto">
               {/* On phones the label + title stay pinned while the cards stack; the paragraph scrolls away */}
-              <div data-stack-head className="sticky top-[4.25rem] z-20 max-w-2xl bg-background pb-2 pt-4 before:pointer-events-none before:absolute before:inset-x-0 before:-top-8 before:h-8 before:bg-gradient-to-t before:from-background before:via-background/80 before:to-transparent after:pointer-events-none after:absolute after:inset-x-0 after:-bottom-3 after:h-3 after:bg-gradient-to-b after:from-background/90 after:to-transparent md:static md:bg-transparent md:p-0 md:before:hidden md:after:hidden">
+              <div data-stack-head className="sticky top-[4.25rem] z-20 max-w-2xl bg-background pb-2 pt-4 before:pointer-events-none before:absolute before:inset-x-0 before:-top-[4.5rem] before:h-[4.5rem] before:bg-background after:pointer-events-none after:absolute after:inset-x-0 after:-bottom-3 after:h-3 after:bg-gradient-to-b after:from-background/90 after:to-transparent md:static md:bg-transparent md:p-0 md:before:hidden md:after:hidden">
                 <AnimateIn variant="fade-up">
                   <p className="text-sm font-semibold text-primary mb-3"><T>{"Why Swiftgigs"}</T></p>
                   <h2 className="font-display font-bold text-3xl md:text-[2.6rem] leading-[1.1] tracking-[-0.01em] md:mb-4">
