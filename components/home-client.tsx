@@ -511,10 +511,10 @@ export function HomeClient() {
               </motion.p>
 
               <motion.div variants={fadeUp} initial="hidden" animate="show" custom={3}
-                className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 mb-10">
+                className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 mb-10">
                 <Link href="/waitlist">
                   <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.98 }}>
-                    <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full font-semibold px-7 md:px-9 w-full sm:w-auto h-12 md:h-14 lg:h-12 text-[15px] md:text-[17px] lg:text-[15px] shadow-[0_10px_28px_-10px_rgba(134,87,162,0.65)]">
+                    <Button size="lg" className="bg-primary hover:bg-primary/90 text-white rounded-full font-semibold px-9 md:px-11 h-12 md:h-14 lg:h-12 text-[15px] md:text-[17px] lg:text-[15px] shadow-[0_10px_28px_-10px_rgba(134,87,162,0.65)]">
                       <WhatsAppIcon className="w-4 h-4 mr-2" />
                       <T>{"Join the waitlist"}</T>
                     </Button>
