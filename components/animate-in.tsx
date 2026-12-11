@@ -8,8 +8,8 @@ export type AnimateVariant = 'fade-up' | 'fade-in' | 'fade-left' | 'fade-right' 
 const variants: Record<AnimateVariant, { hidden: string; visible: string }> = {
   'fade-up':    { hidden: 'opacity-0 translate-y-10',  visible: 'opacity-100 translate-y-0' },
   'fade-in':    { hidden: 'opacity-0',                  visible: 'opacity-100' },
-  'fade-left':  { hidden: 'opacity-0 -translate-x-10', visible: 'opacity-100 translate-x-0' },
-  'fade-right': { hidden: 'opacity-0 translate-x-10',  visible: 'opacity-100 translate-x-0' },
+  'fade-left':  { hidden: 'opacity-0 -translate-x-4 md:-translate-x-10', visible: 'opacity-100 translate-x-0' },
+  'fade-right': { hidden: 'opacity-0 translate-x-4 md:translate-x-10', visible: 'opacity-100 translate-x-0' },
   'zoom-in':    { hidden: 'opacity-0 scale-95',         visible: 'opacity-100 scale-100' },
 };
 

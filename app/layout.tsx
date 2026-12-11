@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Geist, Bricolage_Grotesque } from 'next/font/google'
 import Script from 'next/script'
 import { CookieConsent, ConsentAnalytics } from '@/components/cookie-consent'
+import { LangProvider } from '@/components/lang'
 import './globals.css'
 
 const _geist = Geist({ subsets: ['latin'] });
@@ -55,6 +56,7 @@ export const metadata: Metadata = {
       { url: '/favicon.ico', sizes: 'any' },
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
       { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
       { url: '/android-chrome-192x192.png', sizes: '192x192', type: 'image/png' },
       { url: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png' },
     ],
@@ -82,7 +84,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className="bg-background scroll-smooth">
       <body className={`${bricolage.variable} font-sans antialiased`}>
-        {children}
+        <LangProvider>{children}</LangProvider>
         <CookieConsent />
         <ConsentAnalytics />
         <Script

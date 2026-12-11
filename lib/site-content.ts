@@ -3,16 +3,16 @@
 
 export const howItWorksSteps = [
   {
-    title: 'Message Us on WhatsApp',
-    desc: 'Tell us what you need in one chat message: an errand, a cleaner, a quick repair.',
+    title: 'Send Us a WhatsApp Message',
+    desc: 'Tell us what you need. It can be an errand, a cleaner or a small repair.',
   },
   {
-    title: 'Pick a Verified Worker',
-    desc: 'Choose from verified workers near you and agree the price in the chat.',
+    title: 'Choose a Worker',
+    desc: 'See workers near you who we have checked. Pick one and agree the price in the chat.',
   },
   {
     title: 'It Gets Done',
-    desc: 'Your payment stays in escrow until you confirm the job is done.',
+    desc: 'We keep your money safe until you say the job is done.',
   },
 ];
 
@@ -26,37 +26,37 @@ export type Faq = {
 export const faqs: Faq[] = [
   {
     q: 'What is Swiftgigs?',
-    a: 'Swiftgigs is a WhatsApp-based platform that connects people in Nigeria with identity-verified local workers for everyday tasks like cleaning, errands, deliveries, repairs, beauty, laundry and more, no app download required.',
+    a: 'Swiftgigs helps people in Nigeria find trusted workers near them, all on WhatsApp. The workers can clean, run errands, deliver, repair, do hair and beauty, wash clothes and more. You do not need to download an app.',
     link: { href: '/blog/making-help-accessible-in-nigeria', label: 'Read our story' },
   },
   {
     q: 'How does Swiftgigs work?',
-    a: 'You send a WhatsApp message describing what you need. Swiftgigs shows you verified workers near you. You pick one, agree the price in the chat, and pay into escrow.',
+    a: 'You send a WhatsApp message to tell us what you need. We show you workers near you. You choose one, agree the price in the chat, and pay through Swiftgigs. We keep the money safe until the job is done.',
     link: { href: '/blog/getting-started-with-swiftgigs', label: 'Read the step-by-step guide' },
   },
   {
     q: 'Do I need to download an app to use Swiftgigs?',
-    a: 'No. Swiftgigs runs entirely on WhatsApp, the app most people in Nigeria already use every day. There is nothing extra to install.',
+    a: 'No. Swiftgigs works on WhatsApp, the app you already use every day. There is nothing new to install.',
   },
   {
     q: 'Is Swiftgigs safe to use?',
-    a: 'We built safety into the flow. Workers are verified against their NIN and payout bank account name, customers verify their NIN on their first job, and contact details are shared only once payment is in escrow. A meeting code and a door check confirm the right person arrives, and payments are held in escrow until you confirm the work is done. No platform can remove all risk, so always use the checks.',
+    a: 'Yes. We built safety into every step. We check each worker’s NIN and make sure it matches the name on their bank account. Customers also check their NIN on their first job. Phone numbers are shared only after you have paid. A meeting code helps you confirm the right person has come to your door. We keep your money safe until you say the job is done. No one can remove all risk, so please always use these checks.',
   },
   {
     q: 'Which cities does Swiftgigs operate in?',
-    a: 'Swiftgigs works anywhere in Nigeria where workers have signed up. We search within 50 km of you first and offer a wider search if nobody is nearby.',
+    a: 'Swiftgigs works anywhere in Nigeria where workers have joined. We look for workers within 50 km of you first. If there is nobody close, we look farther.',
   },
   {
     q: 'What services can I request on Swiftgigs?',
-    a: 'There are 15 service categories, including errands, cleaning, home repairs, appliance repair, food and restaurant orders, beauty, laundry, moving and delivery, power and water, auto, tech and events.',
+    a: 'There are 15 kinds of jobs. They include errands, cleaning, home repairs, fixing machines and gadgets, food orders, hair and beauty, laundry, moving and delivery, light and water, cars, tech and events.',
     link: { href: '/blog/tasks-to-delegate', label: 'See 5 tasks worth delegating' },
   },
   {
     q: 'How much does Swiftgigs cost?',
-    a: 'Prices are not fixed. You negotiate and agree the final price with your service provider through Swiftgigs before the job starts. Swiftgigs takes a 10% commission, capped at ₦10,000, from the worker’s payout.',
+    a: 'There is no fixed price. You and the worker agree on the price in the chat before the job starts. Swiftgigs takes 10% of what the worker earns, and never more than ₦10,000.',
   },
   {
     q: 'How do I become a Swiftgigs worker?',
-    a: 'Join the worker waitlist on the website. When onboarding opens, you register inside WhatsApp with your name, location, service and payout bank account, and your NIN is verified before your first job.',
+    a: 'Join the worker waitlist on this website. When we open for workers, you sign up on WhatsApp with your name, where you live, the work you do and your bank account. We check your NIN before your first job.',
   },
 ];

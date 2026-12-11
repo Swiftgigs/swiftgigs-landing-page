@@ -4,6 +4,7 @@ import { Home, ListChecks } from 'lucide-react';
 import { PageNav, PageFooter } from '@/components/page-nav';
 import { Button } from '@/components/ui/button';
 import { TaskIllustration } from '@/components/task-illustration';
+import { T } from '@/components/lang';
 
 export const metadata: Metadata = {
   title: 'Page Not Found | Swiftgigs',
@@ -17,29 +18,27 @@ export default function NotFound() {
       <PageNav />
 
       <main className="relative flex-1 flex items-center justify-center overflow-hidden px-4 py-16 md:py-24">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(120,90,150,0.1)_1px,transparent_0)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_90%_80%_at_50%_30%,black,transparent)]" aria-hidden />
-        <div className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-80 rounded-full bg-primary/[0.09] blur-3xl" aria-hidden />
 
         <div className="relative text-center max-w-xl">
           <TaskIllustration variant="lost" className="mx-auto mb-6 w-[min(24rem,90%)] h-auto" />
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-3">
+          <span className="inline-block text-sm font-semibold text-primary mb-3">
             Error 404
           </span>
           <h1 className="text-3xl sm:text-4xl font-display font-bold tracking-[-0.015em] leading-[1.1] mb-4">
-            This page wandered off
+            <T>{"We cannot find this page"}</T>
           </h1>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            The page you&apos;re looking for doesn&apos;t exist or may have moved. Let&apos;s get you back to something useful.
+            <T>{"We cannot find the page you want. It may have been moved. Let us take you back home."}</T>
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Button asChild size="lg" className="rounded-full w-full sm:w-auto">
               <Link href="/">
-                <Home /> Back to Home
+                <Home /> <T>{"Back to Home"}</T>
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-full w-full sm:w-auto">
               <Link href="/waitlist">
-                <ListChecks /> Join the Waitlist
+                <ListChecks /> <T>{"Join the Waitlist"}</T>
               </Link>
             </Button>
           </div>

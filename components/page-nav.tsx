@@ -5,9 +5,8 @@ import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { WhatsAppIcon } from '@/components/whatsapp-icon';
-import { MetaIcon } from '@/components/meta-icon';
-import { WHATSAPP_LINK } from '@/lib/site-config';
 import { Button } from '@/components/ui/button';
+import { T, LanguageSwitcher } from '@/components/lang';
 
 
 export function PageNav({
@@ -47,10 +46,11 @@ export function PageNav({
             className="hidden sm:inline-flex items-center gap-1.5 text-[13.5px] font-medium text-foreground/60 hover:text-foreground rounded-full px-4 py-2 hover:bg-muted transition-colors group absolute left-1/2 -translate-x-1/2"
           >
             <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
-            {backLabel}
+            <T>{backLabel}</T>
           </Link>
 
           <div className="flex items-center gap-1.5">
+            <LanguageSwitcher />
             <Link
               href={backHref}
               aria-label={backLabel}
@@ -61,7 +61,7 @@ export function PageNav({
             <Link href="/waitlist">
               <Button size="sm" className="bg-primary hover:bg-primary/90 text-white rounded-full px-4 sm:px-5 font-semibold h-9">
                 <WhatsAppIcon className="w-3.5 h-3.5 sm:mr-1" />
-                <span className="hidden sm:inline">Join the waitlist</span>
+                <span className="hidden sm:inline"><T>Join the waitlist</T></span>
               </Button>
             </Link>
           </div>
@@ -71,76 +71,4 @@ export function PageNav({
   );
 }
 
-export function PageFooter() {
-  return (
-    <footer className="bg-ink text-white pt-14 pb-8 px-4 mt-auto relative overflow-hidden">
-      <div aria-hidden className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_45%_70%_at_78%_50%,rgba(134,87,162,0.28),transparent_70%)]" />
-      <div aria-hidden className="absolute inset-0 pointer-events-none bg-[url('/africa-map.svg')] bg-no-repeat bg-[position:right_-5rem_center] md:bg-[position:right_8%_center] bg-[length:auto_105%] opacity-60 md:opacity-90" />
-      <div aria-hidden className="absolute inset-0 pointer-events-none bg-gradient-to-r from-ink via-ink/75 to-transparent md:via-ink/50" />
-      <div className="max-w-6xl mx-auto relative">
-        <div className="grid grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-x-6 gap-y-10 md:gap-10 mb-12">
-          <div className="col-span-2 md:col-span-1">
-            <p className="font-display font-bold text-xl mb-3">Swiftgigs</p>
-            <p className="text-sm text-white/50 leading-relaxed max-w-[16rem] mb-6">
-              Verified local help for everyday tasks, all on WhatsApp.
-            </p>
-            <a href="/waitlist"
-              className="inline-flex items-center gap-2 bg-white/[0.07] hover:bg-white/[0.12] border border-white/10 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors">
-              <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
-              Join the waitlist
-            </a>
-          </div>
-          <div>
-            <h4 className="font-semibold mb-4 text-white/40 text-[13px] uppercase tracking-wider">Company</h4>
-            <ul className="space-y-3 text-[15px] text-white/65">
-              {[['About', '/about'], ['Blog', '/blog'], ['Careers', '/careers']].map(([l, h]) => (
-                <li key={l}><Link href={h} className="hover:text-white transition">{l}</Link></li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h4 className="font-semibold mb-4 text-white/40 text-[13px] uppercase tracking-wider">Legal</h4>
-            <ul className="space-y-3 text-[15px] text-white/65">
-              <li><Link href="/terms" className="hover:text-white transition">Terms &amp; Conditions</Link></li>
-              <li><Link href="/privacy" className="hover:text-white transition">Privacy Policy</Link></li>
-              <li><Link href="/data-deletion" className="hover:text-white transition">Data Deletion</Link></li>
-            </ul>
-          </div>
-          <div className="col-span-2 sm:col-span-1 md:col-span-1">
-            <h4 className="font-semibold mb-4 text-white/40 text-[13px] uppercase tracking-wider">Contact</h4>
-            <ul className="space-y-3 text-[15px] text-white/65">
-              <li><a href="/waitlist" className="hover:text-white transition">Waitlist</a></li>
-              <li><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-white transition">WhatsApp</a></li>
-              <li><a href="mailto:support@useswiftgigs.com" className="hover:text-white transition">Email</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div className="flex flex-wrap justify-center md:justify-start gap-2.5 mb-6">
-          <span className="inline-flex items-center gap-3 bg-white/[0.06] border border-white/10 rounded-full pl-1.5 pr-5 py-1.5">
-            <Image src="/cac-logo.png" alt="Corporate Affairs Commission (CAC) Nigeria seal" width={585} height={579}
-              className="h-9 w-9 rounded-full bg-white object-contain" />
-            <span className="text-left leading-tight">
-              <span className="block text-[12.5px] font-semibold text-white/85">CAC Registered Business</span>
-              <span className="block text-[11px] text-white/45">Corporate Affairs Commission · Nigeria</span>
-            </span>
-          </span>
-          <span className="inline-flex items-center gap-3 bg-white/[0.06] border border-white/10 rounded-full pl-1.5 pr-5 py-1.5">
-            <span className="h-9 w-9 rounded-full bg-white flex items-center justify-center shrink-0">
-              <MetaIcon className="w-[22px] h-auto" />
-            </span>
-            <span className="text-left leading-tight">
-              <span className="block text-[12.5px] font-semibold text-white/85">Meta Verified Business</span>
-              <span className="block text-[11px] text-white/45">Business verified by Meta</span>
-            </span>
-          </span>
-        </div>
-
-        <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-3 text-[13px] text-white/35">
-          <p>&copy; 2026 Swiftgigs Technologies LTD. All rights reserved.</p>
-          <p>Built for Nigeria 🇳🇬</p>
-        </div>
-      </div>
-    </footer>
-  );
-}
+export { SiteFooter as PageFooter } from '@/components/site-footer';

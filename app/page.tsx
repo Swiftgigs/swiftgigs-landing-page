@@ -6,7 +6,7 @@ import { faqs, howItWorksSteps } from '@/lib/site-content';
 export const metadata: Metadata = {
   title: 'Swiftgigs | On-Demand Local Help via WhatsApp, Nigeria',
   description:
-    'Swiftgigs is Nigeria’s WhatsApp-based platform for on-demand local help, for cleaning, errands, deliveries, repairs & more. Message us, pick a verified worker near you, and pay through escrow. No app needed.',
+    'Swiftgigs helps you find trusted workers near you on WhatsApp, for cleaning, errands, deliveries, repairs and more. Send us a message, choose a worker, and pay safely. No app needed.',
   keywords: [
     'on-demand tasks Nigeria',
     'task marketplace Lagos',

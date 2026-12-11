@@ -4,11 +4,11 @@ import { WaitlistClient } from '@/components/waitlist-client';
 export const metadata: Metadata = {
   title: 'Worker Waitlist | Earn With Your Skills on Swiftgigs',
   description:
-    'Swiftgigs worker onboarding is opening across Nigeria. Join the waitlist with your email or WhatsApp number and be first to earn from flexible, escrow-protected jobs near you.',
+    'We are opening for workers across Nigeria soon. Join the waitlist with your email or WhatsApp number and be first to earn from jobs near you, with safe payment.',
   openGraph: {
     title: 'Swiftgigs Worker Waitlist',
     description:
-      'Be first in line to earn from flexible, escrow-protected jobs on WhatsApp.',
+      'Be first in line to earn from jobs near you, on WhatsApp.',
     type: 'website',
     url: 'https://useswiftgigs.com/waitlist',
   },

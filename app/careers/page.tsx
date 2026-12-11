@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
 import { PageNav, PageFooter } from '@/components/page-nav';
-import { Zap, Globe, Heart, BookOpen, TrendingUp, Users, ArrowRight, Lightbulb, Rocket } from 'lucide-react';
-import { WhatsAppIcon } from '@/components/whatsapp-icon';
+import { Globe, BookOpen, TrendingUp, Users, ChevronRight, Lightbulb, Rocket, Mail } from 'lucide-react';
+import { PageHeader } from '@/components/page-header';
+import { ClosingCta } from '@/components/closing-cta';
+import { AnimateIn } from '@/components/animate-in';
+import { T } from '@/components/lang';
 
 export const metadata: Metadata = {
   title: 'Careers at Swiftgigs | Join Our Remote Internship Team',
@@ -23,33 +26,33 @@ export const metadata: Metadata = {
 const whatYouGet = [
   {
     icon: BookOpen,
-    title: 'Real-World Experience',
-    desc: 'Work on an actual product used by real people, not dummy projects or sandbox exercises. Everything you build ships.',
+    title: 'Real Work Experience',
+    desc: 'Work on a real product that real people use. These are not practice projects. Everything you make goes live.',
   },
   {
     icon: TrendingUp,
     title: 'Grow Fast',
-    desc: 'Early-stage startups move at a pace you won\'t find anywhere else. You\'ll learn more in 3 months here than in a year at a corporate job.',
+    desc: 'A new startup moves fast. You will learn more here in 3 months than in a year at a big company.',
   },
   {
     icon: Globe,
     title: '100% Remote',
-    desc: 'Work from anywhere in Nigeria, or the world. We care about what you contribute, not when or where you clock in.',
+    desc: 'Work from anywhere in Nigeria, or anywhere in the world. We care about the work you do, not when or where you do it.',
   },
   {
     icon: Users,
     title: 'Direct Mentorship',
-    desc: 'You won\'t be lost in a team of 200. You\'ll work directly with the founders and have your ideas heard from day one.',
+    desc: 'You will not be lost in a team of 200. You will work with the founders, and your ideas will be heard from day one.',
   },
   {
     icon: Rocket,
-    title: 'Founding Team Energy',
-    desc: 'Be part of the story from the ground floor. The people who help build Swiftgigs now are the ones who\'ll have shaped it when it becomes something big.',
+    title: 'Be There From the Start',
+    desc: 'Join us at the very beginning. The people who help build Swiftgigs now will have helped shape it when it grows big.',
   },
   {
     icon: Lightbulb,
-    title: 'Portfolio-worthy Work',
-    desc: 'Everything you touch is real, live, and impactful. Walk away with work you\'re proud to show, not theoretical case studies.',
+    title: 'Work You Can Be Proud Of',
+    desc: 'Everything you work on is real and live. You leave with work you are proud to show, not just ideas on paper.',
   },
 ];
 
@@ -57,173 +60,115 @@ const roles = [
   {
     title: 'Product & Growth Intern',
     skills: ['Marketing', 'Content', 'Social Media', 'Community'],
-    description: 'Help us tell the Swiftgigs story. You\'ll create content, run social channels, experiment with growth ideas, and talk to real users. If you love building audiences and have a knack for what resonates with Nigerians online, this is yours.',
-    ideal: 'Someone curious about marketing, growth, or product who wants to see what it actually looks like in a startup from day one.',
+    description: 'Help us tell the Swiftgigs story. You will make posts, run our social media pages, try new ideas to reach more people, and talk to real users. If you know what Nigerians like to see online, this role is for you.',
+    ideal: 'Someone who is curious about marketing and wants to see how a startup really works from day one.',
   },
   {
     title: 'Operations & Support Intern',
     skills: ['Communication', 'Problem Solving', 'WhatsApp', 'Organisation'],
-    description: 'Be the voice and backbone of Swiftgigs. You\'ll handle customer and worker communication, spot operational gaps, and help design better processes. If you\'re the person who makes everything run smoother, we need you.',
-    ideal: 'Someone organised, empathetic, and energised by solving people\'s problems in real time.',
+    description: 'Be the voice of Swiftgigs. You will talk to customers and workers, find what is not working, and help us fix it. If you are the person who makes things run smoothly, we need you.',
+    ideal: 'Someone who is organised, kind, and enjoys solving people’s problems quickly.',
   },
   {
     title: 'Tech & Product Intern',
     skills: ['Next.js', 'React', 'TypeScript', 'Design'],
-    description: 'Work directly on the Swiftgigs platform, the website, internal tools, and the systems that power our operations. No ticket queues or slow sprints. Just meaningful work that ships.',
-    ideal: 'A developer or designer who wants real shipping experience on a live product rather than another tutorial project.',
+    description: 'Work on the Swiftgigs website and the tools we use to run the business. No long waiting. Just useful work that goes live.',
+    ideal: 'A developer or designer who wants to work on a real product, not another practice project.',
   },
 ];
+
+const eyebrow = 'text-sm font-semibold text-primary mb-3';
+const heading = 'font-display font-bold tracking-[-0.02em] leading-[1.1] text-3xl md:text-[2.6rem]';
+const card = 'rounded-3xl bg-card shadow-[0_2px_16px_-6px_rgba(32,22,48,0.1)]';
 
 export default function CareersPage() {
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col overflow-x-clip">
       <PageNav />
 
-      {/* Hero */}
-      <section className="py-12 md:py-24 px-4 border-b border-border bg-muted/40">
-        <div className="max-w-4xl mx-auto relative">
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-6">
-            Join the Team
-          </span>
-          <h1 className="text-3xl sm:text-4xl md:text-6xl font-display font-bold tracking-tight mb-6 leading-tight max-w-3xl">
-            We&apos;re Just Getting Started.{' '}
-            <span className="text-primary">Want In?</span>
-          </h1>
-          <p className="text-base md:text-xl text-muted-foreground max-w-2xl leading-relaxed mb-6">
-            Swiftgigs is an early-stage startup building something real for Nigeria. We&apos;re
-            a small team moving fast and figuring things
-            out as we go.
-          </p>
-          {/* <div className="inline-flex items-center gap-2.5 bg-amber-500/10 border border-amber-500/30 text-amber-700 rounded-xl px-4 py-3 text-sm font-medium">
-            <Zap className="w-4 h-4 shrink-0" />
-            These are unpaid internship roles. We can&apos;t pay salaries yet, but we can
-            offer something rare: the chance to help build something from scratch.
-          </div> */}
-        </div>
-      </section>
+      <PageHeader
+        eyebrow="Join the team"
+        title="We are just getting started. Want to join us?"
+        intro="Swiftgigs is a new company building something useful for Nigeria. We are a small team, we move fast, and we learn as we go."
+      />
 
       {/* Honest pitch */}
-      <section className="py-16 md:py-20 px-4">
-        <div className="max-w-3xl mx-auto">
-          <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-6">
-            The Honest Version
-          </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold mb-6">Here&apos;s the deal</h2>
-          <div className="space-y-5 text-muted-foreground leading-relaxed text-lg">
+      <section className="border-t border-border px-4 sm:px-6 py-16 md:py-28">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20">
+          <div>
+            <p className={eyebrow}><T>{"The honest version"}</T></p>
+            <h2 className={heading}><T>{"The simple truth."}</T></h2>
+          </div>
+          <div className="space-y-6 text-foreground/65 leading-relaxed text-[17px] md:text-lg">
             <p>
-              We won&apos;t pretend to be something we&apos;re not. We&apos;re a startup at
-              the very beginning, no big funding rounds, no fancy office, no salary packages.
-              Just a real problem, a real product, and a real opportunity to help shape what
-              this becomes.
+              <T>{"We will not pretend to be something we are not. We are at the very beginning. We have no big investors, no fancy office and no salaries yet. We have a real problem to solve, a real product, and a real chance for you to help shape it."}</T>
             </p>
             <p>
-              What we&apos;re looking for are people who want to learn by doing, not by
-              watching. People who see a half-built thing and want to help finish it. People
-              who are more excited by the idea of &quot;I helped build that&quot; than
-              &quot;I worked there.&quot;
+              <T>{"We are looking for people who learn by doing, not by watching. People who see something half-built and want to help finish it. People who would rather say \"I helped build that\" than \"I worked there.\""}</T>
             </p>
             <p>
-              If that sounds like you, we want to hear from you. Every role is fully remote.
-              Every contribution is visible. And when Swiftgigs grows, the people who were
-              here first will have earned the right to grow with it.
+              <T>{"If that sounds like you, we want to hear from you. Every role is remote, so you can work from home. Everyone can see the work you do. And when Swiftgigs grows, the people who came first will grow with it."}</T>
             </p>
           </div>
         </div>
       </section>
 
       {/* What you get */}
-      <section className="py-16 md:py-20 px-4 bg-muted/40 border-y border-border">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-10">
-            <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-4">
-              What You Get
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold">Not money. Something better.</h2>
-            <p className="text-muted-foreground mt-3 max-w-xl mx-auto">
-              We can&apos;t pay you, yet. But here&apos;s what working with us actually gives you.
-            </p>
+      <section className="border-y border-border bg-muted/40 px-4 sm:px-6 py-16 md:py-28">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-2xl mb-10 md:mb-14">
+            <p className={eyebrow}><T>{"What you get"}</T></p>
+            <h2 className={`${heading} mb-4`}><T>{"Not money. Something better."}</T></h2>
+            <p className="text-lg text-foreground/60"><T>{"We cannot pay you yet. But here is what you get from working with us."}</T></p>
           </div>
-          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
-            {whatYouGet.map((item) => {
-              const Icon = item.icon;
-              return (
-                <div key={item.title} className="bg-card border border-border rounded-2xl p-5 hover:border-primary/40 transition">
-                  <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center mb-4">
-                    <Icon className="w-5 h-5 text-primary" />
-                  </div>
-                  <p className="font-bold mb-1.5">{item.title}</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {whatYouGet.map(({ icon: Icon, title, desc }, i) => (
+              <AnimateIn key={title} variant="fade-up" delay={(i % 3) * 80}>
+                <div className={`${card} h-full p-7 sm:p-8`}>
+                  <Icon className="size-7 text-primary mb-6" strokeWidth={1.5} />
+                  <h3 className="font-display font-bold text-xl mb-2"><T>{title}</T></h3>
+                  <p className="text-[15px] text-foreground/60 leading-relaxed"><T>{desc}</T></p>
                 </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Open roles */}
-      <section className="py-16 md:py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-4">
-              Open Roles
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-bold">Where you can contribute</h2>
-            <p className="text-muted-foreground mt-3">All roles are remote internships. No experience required, only curiosity and drive.</p>
-          </div>
-          <div className="space-y-5">
-            {roles.map((role) => (
-              <div key={role.title} className="bg-card border border-border rounded-2xl p-6 md:p-8 hover:border-primary/40 transition">
-                <div className="flex flex-wrap items-start gap-3 mb-4">
-                  <h3 className="text-xl font-bold flex-1">{role.title}</h3>
-                  <div className="flex gap-2 flex-wrap">
-                    <span className="text-xs font-medium bg-primary/10 text-primary rounded-full px-3 py-1">Internship</span>
-                    <span className="text-xs font-medium bg-muted text-muted-foreground rounded-full px-3 py-1">Remote · Unpaid</span>
-                  </div>
-                </div>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">{role.description}</p>
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {role.skills.map((skill) => (
-                    <span key={skill} className="text-xs border border-border rounded-full px-2.5 py-1 text-muted-foreground">
-                      {skill}
-                    </span>
-                  ))}
-                </div>
-                <p className="text-xs text-muted-foreground italic mb-5">
-                  <span className="font-semibold not-italic text-foreground/70">Ideal for:</span>{' '}
-                  {role.ideal}
-                </p>
-                <a
-                  href={`mailto:elliot@useswiftgigs.com?subject=Internship Application: ${encodeURIComponent(role.title)}`}
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary/80 transition group"
-                >
-                  Apply for this role
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-                </a>
-              </div>
+              </AnimateIn>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Open application */}
-      <section className="py-14 md:py-20 px-4">
-        <div className="final-cta-card max-w-5xl mx-auto rounded-[2rem] text-white px-6 sm:px-10 py-10 sm:py-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div>
-            <h3 className="font-display font-bold text-2xl mb-2">Have a different skill?</h3>
-            <p className="text-white/70 text-[15px] leading-relaxed max-w-lg">
-              We&apos;re open-minded. If you have something to contribute and want to be part of
-              building Swiftgigs, tell us who you are and what you&apos;d bring.
-            </p>
+      {/* Open roles */}
+      <section className="px-4 sm:px-6 py-16 md:py-28">
+        <div className="max-w-4xl mx-auto">
+          <p className={eyebrow}><T>{"Open roles"}</T></p>
+          <h2 className={`${heading} mb-4`}><T>{"Where you can help."}</T></h2>
+          <p className="text-lg text-foreground/60 mb-10 md:mb-14"><T>{"All roles are remote internships. You do not need experience. You only need to be curious and ready to work hard."}</T></p>
+          <div className="space-y-5">
+            {roles.map((role) => (
+              <AnimateIn key={role.title} variant="fade-up">
+                <article className={`${card} p-7 sm:p-10`}>
+                  <p className="text-[13px] font-semibold text-primary mb-2"><T>{"Internship · Remote · Unpaid"}</T></p>
+                  <h3 className="font-display font-bold text-2xl mb-3"><T>{role.title}</T></h3>
+                  <p className="text-foreground/65 leading-relaxed mb-5"><T>{role.description}</T></p>
+                  <p className="text-sm text-foreground/55 leading-relaxed mb-2">
+                    <span className="font-semibold text-foreground"><T>{"Ideal for:"}</T></span> <T>{role.ideal}</T>
+                  </p>
+                  <p className="text-sm text-foreground/45 mb-6">{role.skills.map((k, i) => (<span key={k}>{i > 0 && ' · '}<T>{k}</T></span>))}</p>
+                  <a href={`mailto:elliot@useswiftgigs.com?subject=Internship Application: ${encodeURIComponent(role.title)}`}
+                    className="inline-flex items-center gap-0.5 text-[15px] font-semibold text-primary hover:underline underline-offset-4">
+                    <T>{"Apply for this role"}</T> <ChevronRight className="w-4 h-4" />
+                  </a>
+                </article>
+              </AnimateIn>
+            ))}
           </div>
-          <a
-            href="mailto:elliot@useswiftgigs.com?subject=I want to contribute to Swiftgigs"
-            className="self-start sm:self-auto shrink-0 inline-flex items-center gap-2 bg-white text-primary hover:bg-white/90 font-bold rounded-full px-6 py-3 text-sm transition-colors"
-          >
-            <WhatsAppIcon className="w-4 h-4" />
-            Reach Out
-          </a>
         </div>
       </section>
+
+      <ClosingCta
+        title="Have a different skill?"
+        body="We are open to ideas. If you have a skill and want to help build Swiftgigs, tell us who you are and what you can do."
+        action={{ href: 'mailto:elliot@useswiftgigs.com?subject=I want to contribute to Swiftgigs', label: 'Reach out', icon: Mail }}
+        note={null}
+      />
 
       <PageFooter />
     </div>

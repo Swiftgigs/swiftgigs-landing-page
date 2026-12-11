@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import { PageNav, PageFooter } from '@/components/page-nav';
 import { AnimateIn } from '@/components/animate-in';
 import { ArrowUpRight } from 'lucide-react';
-import { WhatsAppIcon } from '@/components/whatsapp-icon';
-import Link from 'next/link';
+import { PageHeader } from '@/components/page-header';
+import { ClosingCta } from '@/components/closing-cta';
 import Image from 'next/image';
 import { WHATSAPP_LINK, WHATSAPP_DISPLAY } from '@/lib/site-config';
+import { T } from '@/components/lang';
 
 export const metadata: Metadata = {
   title: 'About Swiftgigs | Building Nigeria\'s Most Trusted Task Platform',
@@ -25,208 +26,152 @@ export const metadata: Metadata = {
 };
 
 const stats = [
-  { value: '20',   label: 'closed beta testers' },
-  { value: '15',   label: 'service categories' },
-  { value: '100%', label: 'escrow-protected' },
+  { value: '20',   label: 'people who tested it' },
+  { value: '15',   label: 'kinds of jobs' },
+  { value: '100%', label: 'payments kept safe' },
 ];
 
 const values = [
-  { title: 'Speed',     desc: 'Your time is your most valuable asset. Every feature is built to save it and cut friction.' },
-  { title: 'Trust',     desc: 'Workers are NIN-verified before their first job and payments sit in escrow. Safety is the foundation, not a feature.' },
-  { title: 'Community', desc: 'More than a marketplace: real income for skilled people, and easier access to help for everyone else.' },
+  { title: 'Speed',     desc: 'Your time is valuable. We build everything to save it and make things easy.' },
+  { title: 'Trust',     desc: 'We check every worker’s NIN before their first job, and we keep your money safe until the job is done. Safety comes first.' },
+  { title: 'Community', desc: 'More than a market. Skilled people earn real money, and everyone else gets help more easily.' },
 ];
 
 const differentiators = [
-  'No app download, it all happens in WhatsApp',
-  'Workers NIN-verified before their first job, with a meeting code and door check',
-  'Escrow: you only pay when you are satisfied',
-  'Designed for the Nigerian context and market',
-  'Customer care reviews every dispute',
-  'Fair pricing for customers and workers',
+  'No app to download. It all happens on WhatsApp',
+  'We check every worker’s NIN before their first job, and you get a meeting code for your door',
+  'We keep your money safe. You pay the worker only when you are happy',
+  'Made for Nigeria and how Nigerians live',
+  'Our support team looks into every complaint',
+  'Fair prices for customers and workers',
 ];
 
-const eyebrow = 'inline-block text-xs font-bold uppercase tracking-[0.18em] text-primary mb-4';
+const eyebrow = 'text-sm font-semibold text-primary mb-3';
+const heading = 'font-display font-bold tracking-[-0.02em] leading-[1.1] text-3xl md:text-[2.6rem]';
 
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col overflow-x-clip">
       <PageNav />
 
-      {/* Hero */}
-      <header className="relative overflow-hidden px-4 sm:px-6 pt-14 md:pt-24">
-        <div className="pointer-events-none absolute -left-24 top-10 size-72 rounded-full bg-primary/[0.09] blur-3xl" aria-hidden />
-        <div className="pointer-events-none absolute -right-28 top-40 size-72 rounded-full bg-emerald-400/[0.07] blur-3xl" aria-hidden />
-        <div className="relative max-w-6xl mx-auto">
-          <span className={`${eyebrow} animate-in fade-in slide-in-from-bottom-4 duration-500`}>About Swiftgigs</span>
-          <h1 className="animate-in fade-in slide-in-from-bottom-6 duration-700 font-display font-bold tracking-[-0.03em] leading-[1.02] text-4xl sm:text-6xl md:text-7xl max-w-4xl mb-7">
-            Gigs that live inside the app you <span className="text-primary">already open</span>.
-          </h1>
-          <p className="animate-in fade-in slide-in-from-bottom-4 duration-700 [animation-delay:200ms] text-base md:text-xl text-foreground/60 max-w-xl leading-relaxed">
-            No new app, no new habit. Swiftgigs brings the gig economy to WhatsApp,
-            where people already are every day.
-          </p>
-        </div>
-        <div aria-hidden className="relative select-none pointer-events-none mt-8 md:mt-12 -mb-1">
-          <p className="font-display font-bold text-center whitespace-nowrap leading-[0.76] tracking-[-0.045em] text-[19vw] bg-gradient-to-b from-foreground/[0.08] via-foreground/[0.04] to-transparent bg-clip-text text-transparent">
-            Swiftgigs
-          </p>
-        </div>
-      </header>
+      <PageHeader
+        eyebrow="About Swiftgigs"
+        title="Jobs and help, inside the app you already open."
+        intro="No new app to learn. Swiftgigs brings jobs and help to WhatsApp, where you already are every day."
+      />
 
-      <div className="relative z-10 bg-background rounded-t-[1.75rem] md:rounded-t-[2.5rem] shadow-[0_-18px_44px_-22px_rgba(24,16,36,0.35)] md:shadow-[0_-28px_60px_-24px_rgba(24,16,36,0.28)]">
-
-        {/* Story */}
-        <section className="py-16 md:py-28 px-4 sm:px-6">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20">
-            <AnimateIn variant="fade-up">
-              <div className="md:sticky md:top-28">
-                <span className={eyebrow}>How it started</span>
-                <h2 className="font-display font-bold tracking-[-0.02em] leading-[1.08] text-3xl sm:text-4xl md:text-5xl">
-                  Convenient enough to be a habit.
-                </h2>
-              </div>
-            </AnimateIn>
-            <div className="space-y-6 text-foreground/65 leading-relaxed text-[17px] md:text-lg">
-              {[
-                'Swiftgigs began as an attempt to build a gig economy product that is addictive in the good sense: so convenient that people keep coming back, and so light that it never pulls them out of the apps they already love or asks them to download yet another one.',
-                'The answer was WhatsApp. People check it all day anyway, so gigs reach them where they already are. A WhatsApp notification feels natural, not like spam from an app you forgot you installed. And WhatsApp is one of the most widely adopted messaging apps in the world, especially across Africa, so the platform works for people on almost any phone.',
-                'On the other side, finding reliable help in Nigeria is harder than it should be. You rely on referrals that fall through or people who do not show up, while millions of skilled, hardworking Nigerians look for flexible income. The talent exists. The demand exists. The missing piece was a safe, low-friction way to connect them.',
-                'We have completed a closed beta with 20 testers, running the full request, match, and escrow flow end to end. Their feedback shaped the product directly: the strongest ask was tougher identity checks, so NIN verification, matched to each worker\'s payout account, is now built in. Our waitlist is live and we are onboarding our first workers now.',
+      {/* Story */}
+      <section className="border-t border-border py-16 md:py-28 px-4 sm:px-6">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20">
+          <AnimateIn variant="fade-up">
+            <p className={eyebrow}><T>{"How it started"}</T></p>
+            <h2 className={heading}><T>{"So easy, you will keep using it."}</T></h2>
+          </AnimateIn>
+          <div className="space-y-6 text-foreground/65 leading-relaxed text-[17px] md:text-lg">
+            {[
+                'We wanted to build something so easy that people keep coming back to it. It should never take you away from the apps you love, or ask you to download one more.',
+                'The answer was WhatsApp. People open it many times a day anyway, so help reaches them where they already are. A WhatsApp message feels normal. It does not feel like spam from an app you forgot you installed. And almost everyone in Africa uses WhatsApp, so Swiftgigs works on almost any phone.',
+                'Finding someone you can trust to help you in Nigeria is harder than it should be. Referrals fall through, and people do not show up. At the same time, millions of skilled and hardworking Nigerians are looking for ways to earn. The skill is there. The people who need help are there. What was missing was a safe and easy way to bring them together.',
+                'We have finished a test run with 20 people. They tried everything from asking for help to paying safely. Their feedback changed the product. The biggest thing they asked for was stronger ID checks, so we now check each worker’s NIN and match it to their bank account name. Our waitlist is open, and we are signing up our first workers now.',
               ].map((para, i) => (
-                <AnimateIn key={i} variant="fade-up" delay={i * 80}>
-                  <p>{para}</p>
-                </AnimateIn>
-              ))}
-            </div>
+              <AnimateIn key={i} variant="fade-up" delay={i * 80}>
+                <p><T>{para}</T></p>
+              </AnimateIn>
+            ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Founder */}
-        <section className="px-4 sm:px-6 pb-16 md:pb-28">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20 items-center">
-            <AnimateIn variant="fade-up">
-              <div className="relative mx-auto md:mx-0 w-56 sm:w-72 aspect-[4/5] rounded-[2rem] overflow-hidden bg-gradient-to-br from-primary to-primary/60 shadow-[0_28px_60px_-28px_rgba(134,87,162,0.7)]">
-                <Image
-                  src="/elliot-lucky.png"
-                  alt="Elliot Lucky, founder of Swiftgigs"
-                  width={768}
-                  height={1132}
-                  sizes="(min-width: 640px) 288px, 224px"
-                  className="absolute inset-x-0 bottom-0 w-full h-auto"
-                />
-              </div>
-            </AnimateIn>
-            <AnimateIn variant="fade-up" delay={100}>
-              <span className={eyebrow}>The founder</span>
-              <h2 className="font-display font-bold tracking-[-0.02em] leading-[1.08] text-3xl sm:text-4xl mb-5">Elliot Lucky</h2>
-              <p className="text-foreground/65 leading-relaxed text-[17px] md:text-lg mb-7 max-w-xl">
-                Swiftgigs was founded, designed and built by Elliot, a software developer who wrote
-                the product end to end.
+      {/* Founder */}
+      <section className="px-4 sm:px-6 pb-16 md:pb-28">
+        <AnimateIn variant="fade-up">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-[20rem_1fr] lg:grid-cols-[24rem_1fr] overflow-hidden rounded-3xl bg-card shadow-[0_2px_16px_-6px_rgba(32,22,48,0.1)]">
+            {/* the cut-out runs off its own left, right and bottom edges, so the panel is exactly as wide as the photo */}
+            <div className="bg-secondary flex items-end">
+              <Image src="/elliot-lucky.png" alt="Elliot Lucky, founder of Swiftgigs"
+                width={768} height={1132} sizes="(min-width: 1024px) 384px, (min-width: 768px) 320px, 100vw"
+                className="block w-full h-auto" />
+            </div>
+            <div className="self-center p-7 sm:p-12">
+              <p className={eyebrow}><T>{"The founder"}</T></p>
+              <h2 className={`${heading} mb-5`}>Elliot Lucky</h2>
+              <p className="text-foreground/65 leading-relaxed text-[17px] md:text-lg mb-6">
+                <T>{"Elliot started Swiftgigs. He is a software developer, and he designed and built the whole product himself."}</T>
               </p>
               <a href="https://elliotlucky.com" target="_blank" rel="noopener noreferrer"
-                className="group inline-flex items-center gap-1.5 font-semibold text-primary border-b-2 border-primary/30 hover:border-primary pb-0.5 transition-colors">
-                elliotlucky.com
-                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                className="inline-flex items-center gap-1 font-semibold text-primary hover:underline underline-offset-4">
+                elliotlucky.com <ArrowUpRight className="w-4 h-4" />
               </a>
-            </AnimateIn>
+            </div>
           </div>
-        </section>
+        </AnimateIn>
+      </section>
 
-        {/* Numbers + mission */}
-        <section className="px-4 sm:px-6 pb-16 md:pb-24">
-          <AnimateIn variant="fade-up">
-            <div className="relative overflow-hidden max-w-6xl mx-auto rounded-[1.75rem] sm:rounded-[2.25rem] border border-primary/10 bg-gradient-to-br from-card via-card to-secondary/55 p-7 sm:p-10 md:p-14 shadow-[0_28px_80px_-48px_rgba(72,42,94,0.55)]">
-              <div className="absolute right-0 top-0 h-full w-1/2 opacity-60 [background-image:radial-gradient(circle_at_center,rgba(134,87,162,0.16)_1px,transparent_1px)] [background-size:18px_18px] [mask-image:linear-gradient(to_left,black,transparent)]" aria-hidden />
-              <div className="relative grid md:grid-cols-[1.2fr_0.8fr] gap-10 md:gap-16 items-end">
-                <div>
-                  <span className={eyebrow}>Mission</span>
-                  <p className="font-display font-bold tracking-[-0.02em] leading-[1.1] text-2xl sm:text-3xl md:text-4xl mb-8">
-                    Make everyday help instantly accessible to every Nigerian, and create real income for the people who provide it.
-                  </p>
-                  <span className={eyebrow}>Vision</span>
-                  <p className="text-foreground/65 leading-relaxed max-w-lg">
-                    The operating system for local services in Africa: any city, any task, reliable help nearby.
-                  </p>
-                </div>
-                <dl className="grid grid-cols-3 md:grid-cols-1 gap-6 md:gap-7">
-                  {stats.map((st) => (
-                    <div key={st.label} className="md:border-l-2 md:border-primary/25 md:pl-5">
-                      <dt className="font-display font-bold text-3xl md:text-5xl text-primary tracking-tight">{st.value}</dt>
-                      <dd className="text-xs md:text-sm text-foreground/55 mt-1">{st.label}</dd>
-                    </div>
-                  ))}
-                </dl>
+      {/* Mission + numbers */}
+      <section className="border-y border-border bg-muted/40 px-4 sm:px-6 py-16 md:py-28 text-center">
+        <AnimateIn variant="fade-up" className="max-w-4xl mx-auto">
+          <p className={eyebrow}><T>{"Mission"}</T></p>
+          <p className={`${heading} text-balance mb-12`}>
+            <T>{"Make it easy for every Nigerian to get everyday help quickly, and give the people who do the work a real income."}</T>
+          </p>
+          <p className={eyebrow}><T>{"Vision"}</T></p>
+          <p className="text-lg text-foreground/60 leading-relaxed max-w-xl mx-auto">
+            <T>{"To be the place all over Africa where you find trusted help near you, in any city, for any job."}</T>
+          </p>
+          <dl className="mt-14 grid grid-cols-3 divide-x divide-border">
+            {stats.map((st) => (
+              <div key={st.label} className="flex flex-col-reverse px-2">
+                <dt className="text-xs md:text-sm text-foreground/50"><T>{st.label}</T></dt>
+                <dd className="font-display font-bold text-3xl md:text-5xl tracking-tight mb-1">{st.value}</dd>
               </div>
-            </div>
-          </AnimateIn>
-        </section>
+            ))}
+          </dl>
+        </AnimateIn>
+      </section>
 
-        {/* Values */}
-        <section className="px-4 sm:px-6 pb-16 md:pb-28">
-          <div className="max-w-6xl mx-auto">
-            <AnimateIn variant="fade-up">
-              <span className={eyebrow}>What we stand for</span>
-            </AnimateIn>
-            <ol className="divide-y divide-border border-y border-border">
-              {values.map((v, i) => (
-                <AnimateIn key={v.title} variant="fade-up" delay={i * 80}>
-                  <li className="grid md:grid-cols-[4rem_1fr_1.2fr] gap-2 md:gap-8 items-baseline py-7 md:py-9">
-                    <span className="font-display text-sm font-semibold text-primary/60">0{i + 1}</span>
-                    <h3 className="font-display font-bold text-3xl md:text-4xl tracking-[-0.02em]">{v.title}</h3>
-                    <p className="text-foreground/60 leading-relaxed">{v.desc}</p>
-                  </li>
-                </AnimateIn>
-              ))}
-            </ol>
+      {/* Values */}
+      <section className="px-4 sm:px-6 py-16 md:py-28">
+        <div className="max-w-6xl mx-auto">
+          <h2 className={`${heading} mb-10`}><T>{"What we stand for"}</T></h2>
+          <div className="grid md:grid-cols-3 gap-5">
+            {values.map((v, i) => (
+              <AnimateIn key={v.title} variant="fade-up" delay={i * 80}>
+                <div className="h-full rounded-3xl bg-card p-7 sm:p-9 shadow-[0_2px_16px_-6px_rgba(32,22,48,0.1)]">
+                  <h3 className="font-display font-bold text-2xl mb-3"><T>{v.title}</T></h3>
+                  <p className="text-foreground/60 leading-relaxed"><T>{v.desc}</T></p>
+                </div>
+              </AnimateIn>
+            ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Built different */}
-        <section className="px-4 sm:px-6 pb-16 md:pb-28">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20">
-            <AnimateIn variant="fade-up">
-              <span className={eyebrow}>Why Swiftgigs</span>
-              <h2 className="font-display font-bold tracking-[-0.02em] leading-[1.08] text-3xl sm:text-4xl md:text-5xl">Built different.</h2>
-            </AnimateIn>
-            <ul className="flex flex-wrap gap-2.5 content-start">
-              {differentiators.map((point, i) => (
-                <AnimateIn key={point} variant="fade-up" delay={i * 50}>
-                  <li className="bg-card border border-border rounded-full px-5 py-3 text-sm font-medium text-foreground/75">
-                    {point}
-                  </li>
-                </AnimateIn>
-              ))}
-            </ul>
+      {/* Built different */}
+      <section className="px-4 sm:px-6 pb-16 md:pb-28">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-[0.8fr_1.2fr] gap-8 md:gap-20">
+          <div>
+            <p className={eyebrow}><T>{"Why Swiftgigs"}</T></p>
+            <h2 className={heading}><T>{"Not like the others."}</T></h2>
           </div>
-        </section>
+          <ul className="border-t border-border">
+            {differentiators.map((point) => (
+              <li key={point} className="border-b border-border py-5 text-[17px] text-foreground/75"><T>{point}</T></li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-        {/* CTA */}
-        <section className="pb-14 md:pb-20 px-4 sm:px-6">
-          <AnimateIn variant="fade-up">
-            <div className="final-cta-card max-w-6xl mx-auto rounded-[2rem] text-white px-6 py-14 md:py-20 text-center">
-              <h2 className="font-display font-bold text-3xl md:text-[2.6rem] leading-[1.08] tracking-[-0.01em] mb-5">Ready to experience it?</h2>
-              <p className="text-white/75 mb-9 text-lg leading-relaxed max-w-lg mx-auto">
-                Join the Nigerians already discovering how easy getting things done can be.
-              </p>
-              <a href="/waitlist"
-                className="inline-flex items-center gap-2 bg-white text-primary hover:bg-white/90 font-bold rounded-full px-8 py-4 transition-colors">
-                <WhatsAppIcon className="w-5 h-5" />
-                Join the waitlist
-              </a>
-              <p className="text-sm text-white/60 mt-5">
-                Or{' '}
-                <Link href="/careers" className="text-white underline underline-offset-4 hover:text-white/80 transition-colors">join our team</Link>
-                {' '}and help build something meaningful.
-              </p>
-              <p className="text-sm text-white/60 mt-2">
-                Questions? WhatsApp us on{' '}
-                <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="text-white underline underline-offset-4 hover:text-white/80 transition-colors">{WHATSAPP_DISPLAY}</a>.
-              </p>
-            </div>
-          </AnimateIn>
-        </section>
-
-      </div>
+      <ClosingCta
+        title="Ready to try it?"
+        body="Join the Nigerians who are finding out how easy it is to get things done."
+        secondary={{ href: '/careers', label: 'Join our team' }}
+        note={
+          <p>
+            <T>{"Questions? WhatsApp us on"}</T>{' '}
+            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary hover:underline underline-offset-4">{WHATSAPP_DISPLAY}</a>.
+          </p>
+        }
+      />
 
       <PageFooter />
     </div>
