@@ -79,18 +79,15 @@ export function SiteFooter() {
 
         <div className="mt-10 border-t border-white/10 pt-6 md:mt-16">
           <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-            <ul className="flex flex-wrap gap-x-6 gap-y-3">
-              <li className="flex items-center gap-2.5">
-                <Image src="/cac-logo.png" alt="" width={585} height={579} className="size-6 rounded-full bg-white object-contain" />
-                <span className="text-[13px] text-white/60"><T>{"CAC registered business"}</T></span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <span className="flex size-6 items-center justify-center rounded-full bg-white">
-                  <MetaIcon className="h-auto w-[15px]" />
+            <div className="flex items-center gap-3">
+              <div className="flex -space-x-2.5">
+                <Image src="/cac-logo.png" alt="" width={585} height={579} className="relative z-10 size-8 rounded-full bg-white object-contain ring-2 ring-[#1a1424]" />
+                <span className="flex size-8 items-center justify-center rounded-full bg-white ring-2 ring-[#1a1424]">
+                  <MetaIcon className="h-auto w-[18px]" />
                 </span>
-                <span className="text-[13px] text-white/60"><T>{"Meta verified business"}</T></span>
-              </li>
-            </ul>
+              </div>
+              <span className="text-[13px] font-medium text-white/70">CAC &amp; Meta Verified</span>
+            </div>
             <LanguagePills dark className="lg:order-last" />
             <p className="text-[12.5px] leading-relaxed text-white/40 md:text-[13px]">
               &copy; 2026 Swiftgigs Technologies LTD. All rights reserved.
